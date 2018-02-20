@@ -1,0 +1,28 @@
+## Install
+
+`snap install notepad3`
+
+## After Install Run These
+
+`snap connect notepad3:process-control`
+
+
+## Fixes
+
+KDE Plasma has issues for wine apps pinned on taskmanager.
+
+1. Edit file with your fav editor with root access.
+ `/etc/xdg/taskmanagerrulesrc`
+
+1. Change
+ `ManualOnly=Wine`
+
+1. To
+ `#ManualOnly=Wine`
+
+1. Save
+ logout then login
+
+## Issues
+
+
