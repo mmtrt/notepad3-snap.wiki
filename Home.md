@@ -2,7 +2,7 @@
 
 `snap install notepad3`
 
-## After Install Run These
+## After Install Run Below Command
 
 `snap connect notepad3:process-control`
 
