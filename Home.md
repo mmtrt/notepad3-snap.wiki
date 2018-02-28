@@ -2,7 +2,7 @@
 
 `snap install notepad3`
 
-## After Install Run Below Command
+***After installing this snap it is mandatory to run below command without connecting it snap will not work***
 
 `snap connect notepad3:process-control`
 
