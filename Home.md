@@ -2,12 +2,23 @@
 
 ## Install
 
-`snap install notepad3`
+_Note: After installing this snap it is mandatory to connect plugs without connecting these snap will not work_
 
-***After installing this snap it is mandatory to run below command without connecting it snap will not work***
+**Stable Edge**
 
-`snap connect notepad3:process-control`
+`sudo snap install notepad3 --edge`
 
+**Mandatory Plug**
+
+`sudo snap connect notepad3:process-control`
+
+**Optional Plugs**
+
+`sudo snap connect notepad3:hardware-observe`
+
+`sudo snap connect notepad3:removable-media`
+
+`sudo snap connect notepad3:cups-control`
 
 ## Fixes
 
