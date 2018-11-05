@@ -6,19 +6,11 @@ _Note: After installing this snap it is mandatory to connect plugs without conne
 
 **Stable**
 
-`sudo snap install notepad3`
-
-**Mandatory Plug**
-
-`sudo snap connect notepad3:process-control`
+`snap install notepad3`
 
 **Optional Plugs**
 
-`sudo snap connect notepad3:hardware-observe`
-
 `sudo snap connect notepad3:removable-media`
-
-`sudo snap connect notepad3:cups-control`
 
 ## Fixes
 
